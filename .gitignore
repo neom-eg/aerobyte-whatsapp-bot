@@ -1,0 +1,21 @@
+# secrets and session
+.env
+.env.*
+!.env.example
+auth/
+session/
+*.log
+
+# dependencies
+node_modules/
+
+# local data
+store/
+state.json
+data/
+
+# os / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

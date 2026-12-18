@@ -1,0 +1,32 @@
+{
+  "name": "aerobyte-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Free, self-hosted AI auto-reply assistant for a WhatsApp Business number: device linking (Baileys) plus free AI models. No Meta Cloud API, no per-message fees.",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "whatsapp",
+    "whatsapp-business",
+    "baileys",
+    "auto-reply",
+    "chatbot",
+    "gemini",
+    "groq",
+    "free"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/adammod1234-ops/aerobyte-whatsapp-bot.git"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "7.1.1",
+    "pino": "^9.0.0"
+  }
+}
