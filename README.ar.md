@@ -110,7 +110,7 @@
 **١. أحضر الكود**
 
 ```bash
-git clone https://github.com/adammod1234-ops/aerobyte-whatsapp-bot.git
+git clone https://github.com/neom-eg/aerobyte-whatsapp-bot.git
 cd aerobyte-whatsapp-bot
 npm install
 ```

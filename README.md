@@ -110,7 +110,7 @@ You need: a phone number that can run WhatsApp (WhatsApp Business app is best), 
 **1. Get the code**
 
 ```bash
-git clone https://github.com/adammod1234-ops/aerobyte-whatsapp-bot.git
+git clone https://github.com/neom-eg/aerobyte-whatsapp-bot.git
 cd aerobyte-whatsapp-bot
 npm install
 ```
